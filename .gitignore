@@ -1,3 +1,5 @@
 .env
 venv/
 __pycache__/
+chunks.pkl
+vector_store.index
