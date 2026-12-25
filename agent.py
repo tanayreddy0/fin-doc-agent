@@ -78,3 +78,6 @@ if __name__ == "__main__":
 
     print("\n=== Test 2: Question with weak/no document coverage ===")
     result2 = agent.invoke({"query": "What is the CEO's favorite color?"})
+
+    print("\n=== Test 3: Question about inventory levels ===")
+    result3 = agent.invoke({"query": "What are the inventory levels?"})
